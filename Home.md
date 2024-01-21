@@ -1,4 +1,5 @@
-![Use GitWiki for Documentation.](https://unsplash.com/photos/a-person-standing-on-top-of-a-sand-dune-gVDUuJaG_wM)
+
+<img width="1294" alt="Reference_SC" src="https://github.com/uc-mridul/ucmridul-demo/assets/149560736/ae8a2c8a-adad-4f08-9ec7-70768a78c73a">
 This is the main page of your repository. You can customize it as needed.
 
 ## Getting Started
