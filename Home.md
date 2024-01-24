@@ -1,3 +1,5 @@
+# Welcome to Your Repository!
+
 This is the main page of your repository. You can customize it as needed.
 
 ## Getting Started
@@ -21,5 +23,7 @@ Information on how others can contribute to your project.
 ## License
 
 Specify the license under which your code is distributed.
+
+---
 
 &copy; 2024 Your Name
