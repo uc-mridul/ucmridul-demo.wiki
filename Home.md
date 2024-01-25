@@ -1,5 +1,3 @@
-[Use GitWiki for Documentation.](Reference_SC.png)
-
 Welcome to Your Repository!
 
 This is the main page of your repository. You can customize it as needed.
