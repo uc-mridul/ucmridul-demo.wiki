@@ -26,5 +26,5 @@ Specify the license under which your code is distributed.
 
 ---
 
-&copy; 2024 Your Name
+&copy; 2024 Mridul Kalra
 
