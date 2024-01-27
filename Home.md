@@ -24,7 +24,7 @@ Information on how others can contribute to your project.
 
 Specify the license under which your code is distributed.
 
-# Change Log for `ucmridul-demo`
+## Change Log for `ucmridul-demo`
 
 The change log is a record of all notable changes made to a project. It usually includes records of changes such as bug fixes, new features, etc. Please note that the actual change log would be maintained by the developers and might not be available in this documentation.
 
