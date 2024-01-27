@@ -24,7 +24,18 @@ Information on how others can contribute to your project.
 
 Specify the license under which your code is distributed.
 
----
+# Change Log for `ucmridul-demo`
 
-&copy; 2024 Mridul Kalra
+The change log is a record of all notable changes made to a project. It usually includes records of changes such as bug fixes, new features, etc. Please note that the actual change log would be maintained by the developers and might not be available in this documentation.
+
+## Version 1.0.0
+*Date: 12-Jan-2024*
+*Last Edit By: faizal-ucertify*
+
+- **Added**: `ob_end_flus()` after every header set.
+- **Changed**: Change the style of code defination.
+- **Deprecated**: `utf8json()` replace with `mb8encoding()`.
+- **Removed**: remove `.env` file dependency.
+- **Fixed**: Undefined array key `course_code` on line 224. resolved.
+- **Security**: throtlling prevention settedup setup.
 
